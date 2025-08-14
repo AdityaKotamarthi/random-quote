@@ -1,0 +1,10 @@
+import random
+
+quotes = [
+    "Believe you can and you're halfway there.",
+    "Do something today that your future self will thank you for.",
+    "Dream big and dare to fail.",
+    "It always seems impossible until it is done."
+]
+
+print(random.choice(quotes))
